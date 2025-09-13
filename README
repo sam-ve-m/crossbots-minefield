@@ -1,0 +1,41 @@
+2. Campo Minado
+Campo Minado é um jogo clássico de raciocínio e lógica, geralmente incluído
+nos sistemas Windows.
+● O tabuleiro é formado por uma grade de células.
+● Algumas dessas células escondem minas.
+● O objetivo do jogador é revelar todas as casas seguras sem clicar
+em uma mina.
+
+Quando o jogador abre uma célula:
+● Se houver uma mina, ele perde imediatamente.
+● Se não houver mina, aparece um número indicando quantas
+minas existem nas casas vizinhas (até 8 vizinhas possíveis).
+● Se o número for 0, o jogo revela automaticamente a região de
+casas seguras conectadas.
+
+O jogo termina quando:
+● Todas as casas sem minas são reveladas (vitória), ou
+● O jogador revela uma mina (derrota).
+
+Você deve implementar, em Python ou C, uma versão simplificada do jogo
+Campo Minado para rodar no terminal(se quiser pode aprimorar mais).
+O programa deve:
+1. Criar um tabuleiro quadrado de tamanho N x N, onde N é
+fornecido pelo usuário no início do jogo.
+2. Sortear a posição de minas (aproximadamente 15% das casas
+do tabuleiro devem conter minas).
+3. Permitir que o jogador escolha repetidamente uma coordenada
+(linha, coluna) para revelar.
+○ Se a casa contiver uma mina, o jogo termina com derrota.
+○ Se a casa não contiver mina, mostrar o número de
+minas adjacentes (8 vizinhos possíveis).
+
+4. O jogo termina quando o jogador:
+○ Revela uma mina (derrota)
+○ Ou revela todas as casas seguras (vitória)
+5. O programa deve atualizar o tabuleiro a cada jogada e exibir o
+estado atual, usando a seguinte representação:
+○ # para casas ainda não reveladas
+○ * para minas (somente visíveis no final ou se explodirem)
+○ Números (0 a 8) para casas já reveladas, indicando
+quantas minas existem ao redor.
